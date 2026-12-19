@@ -1,6 +1,7 @@
 *{
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
+/* nav-bar */
 .nav-container{
     display: flex;
     justify-content: center;
@@ -10,19 +11,23 @@
     border-bottom: 1px solid gainsboro;
     margin-left: 80px;
     margin-right: 80px;
-    height: 30px;
+    height: 50px;
 }
 .nav-list{
     text-decoration: none;
     color: rgb(87, 86, 86);
 }
+.nav-list:hover{
+    font-size:0.85rem ;
+}
+/* Slow morning part */
 .container{
     display: flex;
     justify-content: center;
     text-align: center;
 }
-h1{
-    font-size: 40px;
+.slow{
+    font-size: 42px;
 }
 .first-container{
     width: 500px;
@@ -30,14 +35,369 @@ h1{
 .text{
     padding-left:50px;
     padding-right: 50px;
+    color: rgb(84, 85, 85);
+}
+.window{
+    color: rgb(84, 85, 85);
 }
 .btn-menu{
     margin-top: 10px;
-    background-color: rgb(145, 81, 2);
-    color: white;
+    background-color: rgb(136, 64, 16);
+    color: #FFFFFF;
     width: 110px;
     height: 35px;
     border-radius: 8px ;
     border: none;
 }
+.btn-menu:hover{
+    background-color: rgb(104, 49, 13);
+    cursor: pointer;
+}
+/* Our menu part */
+.container-1{
+    background-color: rgb(247, 239, 230);
+     margin-top:40px;
+     height: 350px;
+     width: auto;
+}
+.menu{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.our-menu{
+    text-align: center;
+    padding-top: 50px;
+}
+.menu-txt{
+    color: rgb(84, 85, 85);
+    font-size: 0.8rem;
+}
+
+.price{
+    color: rgb(177, 103, 34);
+}
+.menu-list{
+    display: flex;
+    height: 5px;
+}
+/* dot part */
+.dotted{
+    margin-left: 5px;
+   border-bottom: 1px dotted gainsboro;
+   width: 200px;
+   height: 14px;
+   
+}
+.beans{
+    width: 215px;
+}
+.coffee{
+    width:205px ;
+}
+/* 3rd section details */
+.section-details{
+    height: 500px;
+    background-color: rgb(248, 246, 246);
+}
+.details{
+ display: flex;
+ justify-content: center; 
+ height: 280px;
+ border-bottom:1px solid gainsboro;
+ margin-left: 200px;
+ margin-right: 200px;
+ }
+.container-details{
+    border: 2px solid  rgb(220, 221, 221);
+    margin-left:20px;
+    width: 250px;
+    height: 120px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    margin-top: 70px;
+}
+.container-details:hover{
+    border: 2px solid rgb(184, 185, 185);
+}
+.anchor-details{
+    text-decoration: none;
+    color: rgb(84, 85, 85) ;
+}
+.hours,.say-hi,.find-us{
+    color: black;
+}
+.details-txt{
+    font-size: small;
+}
+/* Joining email */
+.joining-email{
+    text-align: center;
+}
+.join-txt{
+    color: rgb(97, 99, 99);
+}
+input{
+    border-radius: 5px;
+    border: none;
+    height:30px;
+    width: 250px;
+    padding-left:10px ;
+    background-color: #FFFFFF;
+}
+.join-btn{
+    height:35px ;
+    width: 55px;
+    border: none;
+    border-radius: 5px;
+    margin-left: 8px;
+    background-color:rgb(136, 64, 16);
+    color: #f4f0f0;
+}
+.join-btn:hover{
+    background-color: rgb(105, 50, 13);
+    cursor: pointer;
+}
+/* Media part for responsive for all device */
+@media(810px<=width<1100px){
+      .container-details{
+    border: 2px solid  rgb(220, 221, 221);
+    margin-right:0px;
+    width: 150px;
+    height: 120px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    margin-top: 30px;
+}
+.details{
+    height: 180px;
+}
+.menu-item-1{
+    width: 250px;
+}
+.menu-item-2{
+    width: 250px;
+}
+.slow{
+    font-size: 35px;
+}
+.text{
+    font-size: small;
+}
+.window{
+    font-size: small;
+}
+}
+@media(790px<=width<810px){
+     .container-details{
+    border: 2px solid  rgb(220, 221, 221);
+    margin-right:0px;
+    width: 160px;
+    height: 120px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    margin-top: 30px;
+}
+.details{
+    height: 180px;
+}
+.menu-item-1{
+    width: 220px;
+}
+.menu-item-2{
+    width: 220px;
+}
+}
+@media(600px<=width<790px){
+     .container-details{
+    border: 2px solid  rgb(220, 221, 221);
+    margin-right:0px;
+    width: 100px;
+    height: 110px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    margin-top: 30px;
+    font-size: 15px;
+}
+.details{
+    height: 180px;
+}
+.menu-item-1{
+    width: 170px;
+}
+.menu-item-2{
+    width: 170px;
+}
+.slow{
+    font-size: 35px;
+}
+.text{
+    font-size: small;
+}
+.window{
+    font-size: small;
+}
+}
+@media(490px<=width<600px){
+.container-1{
+    background-color: rgb(247, 239, 230);
+     margin-top:40px;
+     height: 350px;
+     width: 100%;
+}
+.menu{
+display:block;
+}
+.menu-item-1{
+    width: 100%;
+    padding-left:100px;
+}
+.menu-item-2{
+    width: 100%;
+    padding-left: 100px;
+}
+.container-details{
+    border: 2px solid  rgb(220, 221, 221);
+    margin-right:0px;
+    width: 120px;
+    height: 100px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    margin-top: 70px;
+    font-size: 12px;
+}
+.slow{
+    font-size: 35px;
+}
+.text{
+    font-size: small;
+}
+.window{
+    font-size: small;
+}
+}
+@media(400px<=width<490px){
+.container-1{
+    background-color: rgb(247, 239, 230);
+     margin-top:40px;
+     height: 350px;
+     width: 100%;
+}
+.menu{
+display:block;
+}
+.menu-item-1{
+    width: 250px;
+    padding-left:100px;
+}
+.menu-item-2{
+    width: 250px;
+    padding-left: 100px;
+}
+.container-details{
+    border: 2px solid  rgb(220, 221, 221);
+    margin-right:0px;
+    width: 80px;
+    height: 80px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    margin-top: 30px;
+    font-size: 12px;
+}
+.details{
+    height: 150px;
+}
+.slow{
+    font-size: 41px;
+}
+.text{
+    font-size:10px;
+}
+.window{
+    font-size: 10px;
+}
+.say-hello{
+    font-size: 12px;
+}
+.join-txt{
+    font-size: 8px;
+}
+.nav-container{
+    height: 30px;
+}
+.nav-list{
+    font-size: 0.6rem;
+}
+}
+@media(max-width:400px){
+.container-1{
+    background-color: rgb(247, 239, 230);
+     margin-top:40px;
+     height: 350px;
+     width: 400px;
+}
+.menu{
+display:block;
+}
+.menu-item-1{
+    width: 220px;
+    padding-left:70px;
+}
+.menu-item-2{
+    width: 220px;
+    padding-left: 70px;
+}
+.container-details{
+    border: 2px solid  rgb(220, 221, 221);
+    margin-right:0px;
+    width: 60px;
+    height: 60px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    margin-top: 30px;
+    font-size: 9px;
+}
+.our-menu{
+    padding-right: 110px;
+}
+.details{
+    height: 150px;
+}
+.slow{
+    font-size: 41px;
+}
+.text{
+    font-size:10px;
+}
+.window{
+    font-size: 10px;
+}
+.say-hello{
+    font-size: 12px;
+}
+.join-txt{
+    font-size: 8px;
+}
+.nav-container{
+    height: 30px;
+}
+.nav-list{
+    font-size: 0.6rem;
+}
+input{
+    width: 120px;
+}
+}
+
+
+
+
+
 
